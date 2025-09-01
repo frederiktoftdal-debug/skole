@@ -1,0 +1,1 @@
+console.log('SPIN-webdemo loader...');
